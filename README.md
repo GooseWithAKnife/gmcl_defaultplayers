@@ -14,10 +14,6 @@ build the `gmcl_defaultplayers` project in Release / x64.
 
 ## Install
 
-```
-powershell -File .\install_to_gmod.ps1 -GModRoot "D:\Program Files (x86)\Steam\steamapps\common\GarrysMod\garrysmod"
-```
-
 Drops three files:
 
 - `garrysmod/lua/bin/gmcl_defaultplayers_win64.dll`  the module
