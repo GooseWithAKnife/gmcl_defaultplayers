@@ -1,9 +1,7 @@
 # gmcl_defaultplayers
 
 Client-side gmod binary module. Hooks the RecvProxy for `m_nModelIndex` and
-rewrites every player-slot netupdate to a precached fallback. 
-No more ERROR playermodels, regardless of PVS, because the hook lives at 
-the netvar decode point the engine invokes on every delta.
+rewrites every player slot netupdate to a precached fallback. 
 
 Target: 64-bit gmod (x86-64 main branch). Output:
 `gmcl_defaultplayers_win64.dll`.
